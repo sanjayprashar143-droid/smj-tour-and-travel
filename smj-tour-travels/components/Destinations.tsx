@@ -36,7 +36,7 @@ export default function Destinations() {
           </h2>
 
           <p className="mt-4 text-lg text-gray-600">
-            Explore Kullu Valley & Beyond with SMJ Tour & Travels
+            Explore Kullu Valley & Beyond with SMG Tour & Travels
           </p>
         </div>
 

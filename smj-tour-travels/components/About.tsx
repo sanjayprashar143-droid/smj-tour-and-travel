@@ -5,7 +5,7 @@ export default function About() {
 
         <div className="text-center mb-12">
           <h2 className="text-5xl font-bold text-gray-900">
-            About SMJ Tour & Travels
+            About SMG Tour & Travels
           </h2>
 
           <p className="text-gray-600 text-lg mt-4">
@@ -19,7 +19,7 @@ export default function About() {
           <div>
             <img
               src="/images/hero.jpg"
-              alt="SMJ Tour & Travels"
+              alt="SMG Tour & Travels"
               className="w-full rounded-3xl shadow-xl"
             />
           </div>
@@ -31,7 +31,7 @@ export default function About() {
             </h3>
 
             <p className="text-gray-700 leading-8 mb-5">
-              SMJ Tour & Travels provides reliable taxi services and customized
+              SMG Tour & Travels provides reliable taxi services and customized
               tour packages across Kullu, Manali, Manikaran Sahib, Lahaul Valley
               and Kaza.
             </p>

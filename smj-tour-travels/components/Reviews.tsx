@@ -16,7 +16,7 @@ export default function Reviews() {
       name: "Amit Kumar",
       location: "Jaipur",
       review:
-        "We enjoyed our Kullu-Manali trip. Thank you SMJ Tour & Travels for making our vacation memorable.",
+        "We enjoyed our Kullu-Manali trip. Thank you SMG Tour & Travels for making our vacation memorable.",
     },
   ];
 

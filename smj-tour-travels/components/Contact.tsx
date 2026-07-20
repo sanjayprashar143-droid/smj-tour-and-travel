@@ -9,7 +9,7 @@ export default function Contact() {
           </h2>
 
           <p className="text-gray-600 mt-4 text-lg">
-            Get in touch with SMJ Tour & Travels.
+            Get in touch with SMG Tour & Travels.
           </p>
         </div>
 
@@ -19,7 +19,7 @@ export default function Contact() {
             <h3 className="text-2xl font-bold mb-6">Contact Information</h3>
 
             <p className="mb-4">📞 +91 98056 35580</p>
-            <p className="mb-4">📧 smjtourtravels@gmail.com</p>
+            <p className="mb-4">📧 smgtourtravels@gmail.com</p>
             <p className="mb-4">📍 Kullu, Himachal Pradesh</p>
 
             <a
