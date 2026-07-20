@@ -15,7 +15,7 @@ export default function Sidebar() {
         {/* Dashboard */}
         <a
           href="/admin"
-          className="flex items-center gap-3 bg-yellow-400 text-slate-900 font-semibold rounded-xl px-4 py-3"
+          className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
         >
           📊 Dashboard
         </a>
@@ -28,20 +28,28 @@ export default function Sidebar() {
           📅 Bookings
         </a>
 
-        {/* Vehicles */}
-        <a
-          href="/admin/vehicles"
-          className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
-        >
-          🚖 Vehicles
-        </a>
-
-        {/* Drivers */}
+        {/* Driver Partners */}
         <a
           href="/admin/drivers"
           className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
         >
-          👨 Drivers
+          👨 Driver Partners
+        </a>
+
+        {/* Hotel Partners */}
+        <a
+          href="/admin/hotels"
+          className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
+        >
+          🏨 Hotel Partners
+        </a>
+
+        {/* Activities */}
+        <a
+          href="/admin/activities"
+          className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
+        >
+          🎯 Activities
         </a>
 
         {/* Tour Packages */}
@@ -52,20 +60,28 @@ export default function Sidebar() {
           📦 Tour Packages
         </a>
 
+        {/* Customers */}
+        <a
+          href="/admin/customers"
+          className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
+        >
+          👥 Customers
+        </a>
+
         {/* Payments */}
         <a
           href="/admin/payments"
           className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
         >
-          💳 Payments
+          💰 Payments
         </a>
 
-        {/* Reviews */}
+        {/* Reports */}
         <a
-          href="/admin/reviews"
+          href="/admin/reports"
           className="flex items-center gap-3 hover:bg-slate-800 rounded-xl px-4 py-3 transition"
         >
-          ⭐ Reviews
+          📈 Reports
         </a>
 
         {/* Settings */}
@@ -81,7 +97,7 @@ export default function Sidebar() {
       {/* Footer */}
       <div className="absolute bottom-5 left-0 w-full px-6">
         <div className="border-t border-slate-700 pt-4 text-center text-xs text-slate-400">
-          © 2026 SMG Tour & Travels
+          © 2026 SMG Tour & Travels ERP
         </div>
       </div>
 
