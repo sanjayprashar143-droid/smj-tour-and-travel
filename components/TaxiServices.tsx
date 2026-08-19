@@ -51,6 +51,7 @@ export default function TaxiServices() {
     >
       <div className="max-w-7xl mx-auto px-6">
 
+        {/* SECTION HEADER */}
         <div className="text-center mb-14">
           <h2 className="text-4xl md:text-5xl font-bold text-gray-900">
             Our Taxi Fleet
@@ -61,6 +62,7 @@ export default function TaxiServices() {
           </p>
         </div>
 
+        {/* TAXI CARDS */}
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
 
           {taxis.map((taxi) => (
@@ -69,6 +71,7 @@ export default function TaxiServices() {
               className="overflow-hidden rounded-2xl bg-white shadow-lg transition duration-300 hover:-translate-y-2 hover:shadow-2xl"
             >
 
+              {/* VEHICLE IMAGE */}
               <Image
                 src={taxi.image}
                 alt={taxi.name}
@@ -79,38 +82,49 @@ export default function TaxiServices() {
 
               <div className="p-6">
 
+                {/* VEHICLE NAME */}
                 <h3 className="text-2xl font-bold text-gray-900">
                   {taxi.name}
                 </h3>
 
+                {/* VEHICLE DETAILS */}
                 <div className="mt-4 space-y-2 text-gray-600">
 
-                  <p>👥 <strong>Capacity:</strong> {taxi.seats}</p>
+                  <p>
+                    👥 <strong>Capacity:</strong>{" "}
+                    {taxi.seats}
+                  </p>
 
-                  <p>❄️ <strong>AC:</strong> {taxi.ac}</p>
+                  <p>
+                    ❄️ <strong>AC:</strong>{" "}
+                    {taxi.ac}
+                  </p>
 
-                  <p>🧳 <strong>Luggage:</strong> {taxi.luggage}</p>
+                  <p>
+                    🧳 <strong>Luggage:</strong>{" "}
+                    {taxi.luggage}
+                  </p>
 
-                  <p>📍 <strong>Service:</strong> {taxi.trip}</p>
+                  <p>
+                    📍 <strong>Service:</strong>{" "}
+                    {taxi.trip}
+                  </p>
 
                 </div>
 
+                {/* DATABASE BOOKING BUTTON */}
                 <a
-                  href="https://wa.me/919805635580"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="mt-6 inline-block w-full rounded-xl bg-green-600 py-3 text-center font-semibold text-white transition duration-300 hover:bg-green-700"
+                  href="#booking"
+                  className="mt-6 block w-full rounded-xl bg-yellow-400 py-3 text-center font-semibold text-black transition duration-300 hover:bg-yellow-500"
                 >
-                  🚖 Book on WhatsApp
+                  🚖 Book Now
                 </a>
 
               </div>
-
             </div>
           ))}
 
         </div>
-
       </div>
     </section>
   );

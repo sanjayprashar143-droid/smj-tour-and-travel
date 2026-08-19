@@ -1,6 +1,9 @@
 export default function About() {
   return (
-    <section className="py-20 bg-blue-50">
+    <section
+      id="about"
+      className="py-20 bg-blue-50"
+    >
       <div className="max-w-7xl mx-auto px-6">
 
         <div className="text-center mb-12">
@@ -44,31 +47,45 @@ export default function About() {
             <div className="grid grid-cols-2 gap-5">
 
               <div className="bg-white p-5 rounded-xl shadow text-center">
-                <h4 className="text-3xl font-bold text-blue-700">5+</h4>
-                <p className="text-gray-600">Destinations</p>
+                <h4 className="text-3xl font-bold text-blue-700">
+                  5+
+                </h4>
+                <p className="text-gray-600">
+                  Destinations
+                </p>
               </div>
 
               <div className="bg-white p-5 rounded-xl shadow text-center">
-                <h4 className="text-3xl font-bold text-blue-700">24×7</h4>
-                <p className="text-gray-600">Taxi Service</p>
+                <h4 className="text-3xl font-bold text-blue-700">
+                  24×7
+                </h4>
+                <p className="text-gray-600">
+                  Taxi Service
+                </p>
               </div>
 
               <div className="bg-white p-5 rounded-xl shadow text-center">
-                <h4 className="text-3xl font-bold text-blue-700">100%</h4>
-                <p className="text-gray-600">Customer Satisfaction</p>
+                <h4 className="text-3xl font-bold text-blue-700">
+                  100%
+                </h4>
+                <p className="text-gray-600">
+                  Customer Satisfaction
+                </p>
               </div>
 
               <div className="bg-white p-5 rounded-xl shadow text-center">
-                <h4 className="text-3xl font-bold text-blue-700">Safe</h4>
-                <p className="text-gray-600">Comfort Journey</p>
+                <h4 className="text-3xl font-bold text-blue-700">
+                  Safe
+                </h4>
+                <p className="text-gray-600">
+                  Comfort Journey
+                </p>
               </div>
 
             </div>
-
           </div>
 
         </div>
-
       </div>
     </section>
   );

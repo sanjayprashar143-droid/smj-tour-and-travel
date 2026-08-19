@@ -39,50 +39,64 @@ export default function TaxiBooking() {
     });
   };
 
-  const bookTaxi = () => {
-    if (
-      !form.name ||
-      !form.phone ||
-      !form.pickup ||
-      !form.drop ||
-      !form.date ||
-      !form.time ||
-      !form.vehicle
-    ) {
-      alert("Please fill all required fields.");
-      return;
-    }
+  const bookTaxi = async () => {
+  if (
+    !form.name ||
+    !form.phone ||
+    !form.pickup ||
+    !form.drop ||
+    !form.date ||
+    !form.time ||
+    !form.vehicle
+  ) {
+    alert("Please fill all required fields.");
+    return;
+  }
 
+  try {
     const selectedVehicle =
       form.vehicle === "Other"
         ? form.otherVehicle
         : form.vehicle;
 
-    const whatsappMessage = `🚖 *SMG Tour & Travels Booking*
+    const response = await fetch("/api/bookings", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        ...form,
+        vehicle: selectedVehicle,
+      }),
+    });
 
-👤 Name: ${form.name}
-📞 Phone: ${form.phone}
-📧 Email: ${form.email}
+    const result = await response.json();
 
-📍 Pickup: ${form.pickup}
-📍 Drop: ${form.drop}
+    if (result.success) {
+      alert("🎉 Booking submitted successfully!");
 
-📅 Date: ${form.date}
-🕒 Time: ${form.time}
-
-🚗 Vehicle: ${selectedVehicle}
-👥 Passengers: ${form.passengers}
-
-📝 Message:
-${form.message}`;
-
-    const url = `https://wa.me/919805635580?text=${encodeURIComponent(
-      whatsappMessage
-    )}`;
-
-    window.open(url, "_blank");
-  };
-
+      setForm({
+        name: "",
+        phone: "",
+        email: "",
+        pickup: "",
+        drop: "",
+        date: "",
+        time: "",
+        vehicle: "",
+        otherVehicle: "",
+        passengers: "",
+        message: "",
+      });
+    } else {
+      alert(result.message);
+    }
+  } catch (error) {
+    console.error(error);
+    alert("Something went wrong. Please try again.");
+  }
+};
+  
   return (
     <section
       id="booking"
@@ -336,7 +350,7 @@ ${form.message}`;
     onClick={bookTaxi}
     className="w-full rounded-xl bg-green-600 py-4 text-lg font-semibold text-white transition duration-300 hover:bg-green-700"
   >
-    🚖 Book on WhatsApp
+    🚖 Submit Booking
   </button>
 
   <p className="mt-4 text-center text-sm text-gray-500">
